@@ -1,67 +1,68 @@
 <div align="center">
 
-# 🍀 茉莉花猹 Molise
+# 🍀 茉莉花猹 · Molise
 
-**Dum spiro, spero. — 只要活着，就有希望。**  
-*As long as I breathe, I hope.*
+**北京交通大学 · 交通运输 × 信息与计算科学 · 双学位在读**
 
----
+*Beijing Jiaotong University · Transportation Engineering & Information and Computing Science*
 
-**北京交通大学 · 交通运输 + 信息与计算科学 双学士 · 大三**  
-*Beijing Jiaotong University · B.E. in Transportation Engineering & B.S. in Information and Computing Science · Junior*
+[个人博客](https://www.molise.top)　·　[充电站规划](https://github.com/Moliseeee/Charge-me-maybe)　·　[量化研究](https://github.com/Moliseeee/quant)　·　[校园工具](#校园工具)
 
-量化学习者 · A股实战者 · 微信机器人爱好者 · big fan of vibecoding  
-*Quant learner · A-share trader · WeChat bot tinkerer · big fan of vibecoding*
-
-[![Blog](https://img.shields.io/badge/Blog-molise.top-4f7942?style=flat-square&logo=githubpages&logoColor=white)](https://www.molise.top)
-
----
+*Dum spiro, spero.*
 
 </div>
 
-## 🌱 正在做的事 / What I'm up to
+我喜欢把生活里的问题写成可以验证的模型。比如，隔着一条河，地图上最近的充电站，开车过去也最近吗？再比如，一个选股因子在过去几年表现不错，换一段行情还管用吗？
 
-| 中文 | English |
-|---|---|
-| 📚 备考北大金融专硕 431（2028 考研） | Preparing for PKU Master of Finance (431) |
-| 📈 A股量化研究：个人学习项目，风控第一 | A-share quant research — personal learning, risk control first |
-| ⚡ 超大城市充电设施规划建模：国际赛决赛已做完 | EV charging infrastructure planning for megacities — engaged in international contest final |
-| 🤖 微信消息审核 bot：拦截→AI 建议→号主审核，绝不代发 | WeChat review bot: intercept → AI suggestion → owner approves, never auto-replies |
+我主要用 Python 做交通建模和 A 股量化研究，偶尔也写些自己和同学每天都能用上的小工具。
 
-## 📦 项目 / Projects
+## 充电站应该建在哪儿？
 
-| 项目 | 说明 |
-|---|---|
-| [quant](https://github.com/Moliseeee/quant) | A股量化研究/回测框架：无前视偏差 T+1 成交引擎、A股约束（涨跌停/停牌/整手）、因子 IC/IR 验证、walk-forward。个人学习项目，并非机构级 / *A-share quant research & backtest framework: no-lookahead T+1 engine, A-share constraints, factor IC/IR validation, walk-forward. Personal learning, not institutional-grade* |
-| [Charge-me-maybe](https://github.com/Moliseeee/Charge-me-maybe) | 带电网约束的电动汽车充电站选址优化模型：OSM 真实路网 + 交通需求 + 电网容量 → 空间优化建站方案。含哈尔滨全流程算例（报告 / LaTeX 工程 / 结果 / 可复现脚本） / *Grid-constrained EV charging station siting model: OSM road network + travel demand + grid capacity → spatially optimized deployment. Includes a full Harbin case study (report / LaTeX / results / reproducible scripts)* |
-| [astrbot-plugin-review-mode](https://github.com/Moliseeee/astrbot-plugin-review-mode) | AstrBot 微信消息审核插件：LLM 生成建议回复，经号主审核后才发送。审核通知每小时汇总推送，绝不代发 / *AstrBot WeChat review plugin: AI-suggested replies sent only after owner approval. Hourly digest notifications, never auto-replies* |
+**[Charge-me-maybe](https://github.com/Moliseeee/Charge-me-maybe)**　·　OpenStreetMap / GeoPandas / HiGHS / Unreal Engine 5
 
-## 🛠️ 技术栈 / Tech Stack
+我和队友在莫斯科算例中，用道路网络估算车程，再结合电网容量，从 3,305 个候选场地中选出 **199 个站点**。在 18 分钟可达的规划情景下，方案配置了 347 台双枪设备。哈尔滨算例则把需求估算、选址和分期建设串了起来。
 
-| 分类 | 内容 |
-|---|---|
-| 语言 / Languages | Python（主力/primary）· SQL · LaTeX · Markdown |
-| 量化 / Quant | Tushare · akshare · 聚宽 JQData · pandas · 自研回测引擎 |
-| 建模与求解 / Modeling | OSM / osmium · GeoPandas · SCIP / COPT · 网络流与选址优化 |
-| 自动化 / Automation | AstrBot · Hermes Agent · WeFlow · cron |
-| 数据 / Data | SQLite · iFinD · Wind（学习中/learning） |
+<a href="https://github.com/Moliseeee/Charge-me-maybe/tree/main/demos/moscow-station-sim"><img src="https://raw.githubusercontent.com/Moliseeee/Charge-me-maybe/main/demos/moscow-station-sim/docs/images/interactive-gather.png" width="49%" alt="莫斯科各片区的充电需求汇聚到一座站点"></a>
+<a href="https://github.com/Moliseeee/Charge-me-maybe/tree/main/demos/moscow-station-sim"><img src="https://raw.githubusercontent.com/Moliseeee/Charge-me-maybe/main/demos/moscow-station-sim/docs/images/interactive-station.png" width="49%" alt="同一站点的设备和充电接口"></a>
 
-## 🏆 获奖 / Awards
+[查看部署地图](https://github.com/Moliseeee/Charge-me-maybe/blob/main/docs/moscow-charging-plan/03_图表/deployment_map.png) · [阅读论文](https://github.com/Moliseeee/Charge-me-maybe/blob/main/docs/moscow-charging-plan/02_论文源码/MOS_论文_v11.4_合并终版.pdf) · [查看交互演示](https://github.com/Moliseeee/Charge-me-maybe/tree/main/demos/moscow-station-sim)
+
+## 选股因子能经得住样本外检验吗？
+
+**[quant](https://github.com/Moliseeee/quant)**　·　Python / pandas / Tushare / AKShare / JoinQuant
+
+我从五因子组合开始，把信号生成和次日成交分开，再把涨跌停、停牌和交易成本放回回测里。一个值得记录的结果是，扩展到 19 个因子后，聚宽回测的累计收益提高了，夏普比率却下降了。这也是我把回撤和分年度结果一起放进报告的原因。
+
+[回测引擎](https://github.com/Moliseeee/quant/tree/main/src/quant/backtest) · [因子检验](https://github.com/Moliseeee/quant/blob/main/data/output/factor_report.md) · [聚宽回测报告](https://github.com/Moliseeee/quant/blob/main/reference/joinquant/backtest_report.md)
+
+## 日常工具
+
+- **[NineCollage](https://github.com/Moliseeee/nine-collage)**　把横图、竖图和带文字的截图排成九宫格。文字多的图片分到更大的版面，发之前可以先看总览。
+- **[AstrBot 消息审核](https://github.com/Moliseeee/astrbot-plugin-review-mode)**　让模型先拟一条回复，按小时汇总待审消息，再由我决定发送、改写或跳过。
+
+### 校园工具
+
+[北交大课表](https://github.com/Moliseeee/bjtu-timetable) · [普通班课表](https://github.com/Moliseeee/bjtu-timetable-freshman) · [2027 春选课提醒](https://github.com/Moliseeee/personal-reminders)
+
+把课表订阅到日历里，也可以把补退选时间加进 Apple 提醒事项。都是非官方整理，使用前请核对自己的课程和学校通知。
+
+<details>
+<summary><strong>关于我 · About me</strong></summary>
+
+我在准备 2028 年北大金融专硕考试，也喜欢研究微信机器人和 AI 辅助编程。
+
+*I study transportation and computing at Beijing Jiaotong University. My projects range from EV charging networks and factor backtesting to photo layouts and calendar tools.*
+
+**常用工具**　Python、SQL、LaTeX、GeoPandas、SCIP、COPT、SQLite、AstrBot
+
+**竞赛经历**
 
 - 🥈 MathorCup 高校数学建模挑战赛 · 全国二等奖 / *National 2nd Prize*
 - 🥇 北京交通大学数学建模竞赛 · 校级一等奖 / *University 1st Prize*
 - 🥉 中国国际大学生创新大赛 · 全国铜奖 / *National Bronze*
 - 🥈 北交大证券模拟大赛 · 二等奖 / *2nd Prize, Securities Simulation*
 
-## 📊 数据 / Stats
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Moliseeee&show_icons=true&theme=vue&hide_title=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Moliseeee&layout=compact&theme=vue&hide_title=true)
-
-</div>
+</details>
 
 ---
 
@@ -69,9 +70,7 @@
 
 *E quindi uscimmo a riveder le stelle.*
 
-*我们从那儿走出去，重新见到了群星。*  
-*And so we came forth, and once again beheld the stars.*
-
-—— 但丁《神曲·地狱篇》/ *Dante, Inferno*
+我们从那儿走出去，重新见到了群星。  
+—— 但丁《神曲·地狱篇》
 
 </div>
